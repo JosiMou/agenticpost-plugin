@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.agenticpost/agenticpost",
+  "title": "AgenticPost",
+  "description": "Schedule Instagram reels from your agent: upload a video, post at the next free slot.",
+  "version": "1.0.0",
+  "websiteUrl": "https://agenticpost.app",
+  "repository": {
+    "url": "https://github.com/JosiMou/agenticpost-plugin",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://agenticpost.app/mcp"
+    }
+  ]
+}

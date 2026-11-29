@@ -1,0 +1,21 @@
+{
+  "name": "agenticpost",
+  "version": "1.0.0",
+  "description": "Schedule Instagram reels from your agent: upload a video, pick the next free slot, and a person approves when they want to.",
+  "author": {
+    "name": "AgenticPost",
+    "url": "https://agenticpost.app"
+  },
+  "homepage": "https://agenticpost.app",
+  "repository": "https://github.com/JosiMou/agenticpost-plugin",
+  "license": "MIT",
+  "keywords": [
+    "instagram",
+    "reels",
+    "social media",
+    "scheduler",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://agenticpost.app/privacy",
+  "icon": ".claude-plugin/icon.png"
+}

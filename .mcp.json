@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "agenticpost": {
+      "type": "http",
+      "url": "https://agenticpost.app/mcp"
+    }
+  }
+}
