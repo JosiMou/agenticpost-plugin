@@ -1,7 +1,7 @@
 {
   "name": "agenticpost",
   "version": "1.0.0",
-  "description": "Schedule Instagram reels from your agent: upload a video, pick the next free slot, and a person approves when they want to.",
+  "description": "Manage your social media with AI agents. Today it posts Instagram reels: upload, schedule, track.",
   "author": {
     "name": "AgenticPost",
     "url": "https://agenticpost.app"

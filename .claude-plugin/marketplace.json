@@ -5,13 +5,13 @@
     "url": "https://agenticpost.app"
   },
   "metadata": {
-    "description": "The AgenticPost plugin: schedule Instagram reels from Claude Code."
+    "description": "The AgenticPost plugin: manage your social media with AI agents from Claude Code."
   },
   "plugins": [
     {
       "name": "agenticpost",
       "source": "./",
-      "description": "Schedule Instagram reels from your agent through the AgenticPost MCP server.",
+      "description": "Manage your social media with AI agents. Today it posts Instagram reels: upload, schedule, track.",
       "version": "1.0.0"
     }
   ]
