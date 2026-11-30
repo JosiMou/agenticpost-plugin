@@ -1,5 +1,7 @@
 # AgenticPost for AI agents
 
+[![AgenticPost MCP connector](https://glama.ai/mcp/connectors/app.agenticpost/agenticpost/badges/score.svg)](https://glama.ai/mcp/connectors/app.agenticpost/agenticpost)
+
 [AgenticPost](https://agenticpost.app) lets an AI agent schedule Instagram reels. The agent uploads a video and picks the next free slot. You decide per connection whether its posts wait for your approval.
 
 This repository holds no product code. It holds three ways to connect an agent to the hosted MCP server at `https://agenticpost.app/mcp`:
