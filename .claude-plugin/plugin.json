@@ -1,7 +1,7 @@
 {
   "name": "agenticpost",
-  "version": "1.0.0",
-  "description": "Manage your social media with AI agents. Today it posts Instagram reels: upload, schedule, track.",
+  "version": "1.0.1",
+  "description": "Manage your social media with AI agents: schedule Instagram reels and YouTube videos and Shorts.",
   "author": {
     "name": "AgenticPost",
     "url": "https://agenticpost.app"
@@ -12,6 +12,8 @@
   "keywords": [
     "instagram",
     "reels",
+    "youtube",
+    "youtube-shorts",
     "social media",
     "scheduler",
     "mcp"

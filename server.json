@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "app.agenticpost/agenticpost",
   "title": "AgenticPost",
-  "description": "Manage your social media with AI agents. Today it posts Instagram reels: upload, schedule, track.",
-  "version": "1.0.1",
+  "description": "Manage your social media with AI agents: schedule Instagram reels and YouTube videos and Shorts.",
+  "version": "1.0.2",
   "websiteUrl": "https://agenticpost.app",
   "repository": {
     "url": "https://github.com/JosiMou/agenticpost-plugin",

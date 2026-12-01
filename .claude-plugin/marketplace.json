@@ -11,8 +11,8 @@
     {
       "name": "agenticpost",
       "source": "./",
-      "description": "Manage your social media with AI agents. Today it posts Instagram reels: upload, schedule, track.",
-      "version": "1.0.0"
+      "description": "Manage your social media with AI agents: schedule Instagram reels and YouTube videos and Shorts.",
+      "version": "1.0.1"
     }
   ]
 }

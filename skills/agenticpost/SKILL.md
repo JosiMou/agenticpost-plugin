@@ -1,11 +1,11 @@
 ---
 name: agenticpost
-description: Schedule, change or check Instagram reels through AgenticPost. Use when the person asks to post, schedule or queue a reel or video on Instagram, to see what is scheduled or why a post failed, or to change posting times, days off or a pause.
+description: Schedule, change or check Instagram reels and YouTube videos and Shorts through AgenticPost. Use when the person asks to post, schedule or queue a reel, Short or video on Instagram or YouTube, to see what is scheduled or why a post failed, or to change posting times, days off or a pause.
 ---
 
-# Post Instagram reels with AgenticPost
+# Post to Instagram and YouTube with AgenticPost
 
-AgenticPost publishes reels to the person's Instagram channels at the times they set. You reach it through the `agenticpost` MCP server at `https://agenticpost.app/mcp`. The first call asks the person to sign in and pick what this connection may do.
+AgenticPost publishes reels to the person's Instagram accounts, and videos and Shorts to their YouTube channels, at the times they set. You reach it through the `agenticpost` MCP server at `https://agenticpost.app/mcp`. The first call asks the person to sign in and pick what this connection may do.
 
 The server's own instructions name your channels, your permission and whether your posts wait for approval. Follow them over anything here.
 
@@ -22,6 +22,12 @@ The server's own instructions name your channels, your permission and whether yo
 
    With one channel, leave out `channel`. Don't check the time first: a taken or paused slot is refused with the next free one.
 3. **Tell the person** when it goes out and whether it waits for their approval. The result says which.
+
+## YouTube
+
+- The caption is the video's description. Pass `title` (1 to 100 characters, no `<` or `>`) for the title; without it, the caption's first line is the title, cut to 100 characters.
+- YouTube decides the format: a vertical or square video of up to 3 minutes becomes a Short, anything else a regular video. `posts_list` reports which (`youtube_kind`) and the link.
+- Files can be up to 1 GB. A video over 15 minutes needs a verified channel; on an unverified one the post fails its check with the fix.
 
 ## Check and change posts
 
