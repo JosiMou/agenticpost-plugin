@@ -1,0 +1,15 @@
+{
+  "name": "agenticpost",
+  "displayName": "AgenticPost",
+  "version": "1.0.2",
+  "description": "Manage your social media with AI agents: schedule Instagram reels and YouTube videos and Shorts.",
+  "author": {
+    "name": "AgenticPost",
+    "email": "support@agenticpost.app"
+  },
+  "homepage": "https://agenticpost.app",
+  "repository": "https://github.com/JosiMou/agenticpost-plugin",
+  "license": "MIT",
+  "keywords": ["instagram", "reels", "youtube", "youtube-shorts", "social-media", "scheduler", "mcp"],
+  "logo": "assets/logo.png"
+}
